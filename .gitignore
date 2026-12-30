@@ -1,0 +1,35 @@
+# 构建中间文件与二进制产物
+*.o
+*.obj
+*.d
+*.ilk
+*.pdb
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.gch
+*.out
+
+# IDE / 本地工程与生成目录
+.vs/
+.vscode/
+build/
+Debug/
+Release/
+x64/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# 运行输出与临时文件（留在本地）
+sorted*.txt
+bench_results.csv
+exp4_runs*/
+*.tmp
+
+# 大规模本地数据（任务书：基准与外排数据留在本地，按数据包解压获得）
+exp/exp4/data/benchmark/
+exp/exp4/data/external/
